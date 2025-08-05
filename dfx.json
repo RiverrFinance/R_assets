@@ -1,0 +1,17 @@
+{
+  "canisters": {
+    "R_assets_backend": {
+      "candid": "src/R_assets_backend/R_assets_backend.did",
+      "package": "R_assets_backend",
+      "type": "rust"
+    }
+  },
+  "defaults": {
+    "build": {
+      "args": "",
+      "packtool": ""
+    }
+  },
+  "output_env_file": ".env",
+  "version": 1
+}

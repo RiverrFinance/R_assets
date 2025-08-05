@@ -1,0 +1,5 @@
+[workspace]
+members = [
+    "src/R_assets_backend"
+]
+resolver = "2"
